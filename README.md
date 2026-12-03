@@ -24,4 +24,5 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 Want atmospheric 2D lighting, technical art effects, or cross-platform game development from **Amphoteric Studio**?
 
 - **Email:** info@amphotericstudio.com
-- **Commercial Deck (PDF):** `[Commercial Deck PDF — Coming Soon]`
+- **Website:** https://amphotericstudio.com
+- **Commercial Deck (PDF):** [Amphoteric Studio Press Kit](https://amphotericstudio.com/assets/doc/PRESS_KIT_AMPHOTERIC.pdf)
